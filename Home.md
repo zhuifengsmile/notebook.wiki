@@ -1,1 +1,1 @@
-1. JVM
+1. [JVM](https://github.com/zhuifengsmile/notebook/wiki/JVM%E6%96%B0%E7%94%9F%E4%BB%A3%E3%80%81%E8%80%81%E5%B9%B4%E4%BB%A3%E3%80%81%E6%B0%B8%E4%B9%85%E4%BB%A3%E3%80%81%E7%9B%B4%E6%8E%A5%E5%86%85%E5%AD%98)
